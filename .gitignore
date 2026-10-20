@@ -1,0 +1,36 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Client data — nothing real, ever
+/data/client/
+/clientes/
+*.pbix
+*.pbip
+config_cliente.json
+!config_cliente.example.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Generated artifacts (reproduce with the generator)
+/output/
+/data/*.csv
+/data/*.parquet
+!/data/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+.idea/
+.vscode/
